@@ -24,3 +24,9 @@ The curriculum will be made up of the following units:
     - Lessons on dictionaries and lists of dictionaries
 1.  Functions
     - Lessons on writing **very** basic functions, parameters and return values.
+
+## Writing and Markdown Guide
+
+- [Writing Style Guide](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Writing-Style-Guide)
+- [Writing Copy-pastes](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Writing-Copy-Pastes)
+- [Ada Curriculum Philosophy & Code of Conduct](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Curriculum-Philosophy-and-Code-of-Conduct)
